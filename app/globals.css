@@ -1,0 +1,19 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}
+body{background:#FAF7F5;color:#2B2426;font-family:var(--font-sans)}
+section{scroll-margin-top:84px}
+@layer components{
+.eyebrow{@apply text-xs uppercase tracking-[0.2em] text-rose font-semibold}
+.h2{@apply font-serif text-4xl md:text-5xl font-medium leading-tight text-ink}
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-full bg-rose px-6 py-3 text-sm font-semibold text-white transition hover:bg-roseD}
+.btn-o{@apply inline-flex items-center justify-center gap-2 rounded-full border border-rose px-6 py-3 text-sm font-semibold text-roseD transition hover:bg-blush}
+.card{@apply rounded-2xl border border-line bg-white}
+.inp{@apply w-full rounded-xl border border-line bg-white px-4 py-3 text-sm outline-none focus:border-rose}
+.pill{@apply rounded-full px-3 py-1 text-xs font-semibold text-ink}
+.tab{@apply rounded-full border border-line bg-white px-4 py-2 text-sm text-taupe transition hover:border-rose}
+.tab-on{@apply !bg-rose !border-rose !text-white}
+}
+@keyframes marq{to{transform:translateX(-50%)}}
+.marq{animation:marq 28s linear infinite}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}}
+.pop{animation:pop .3s ease}
