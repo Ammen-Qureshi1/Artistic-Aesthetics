@@ -27,18 +27,18 @@ const C = {
     { id:1, cat:"Bridal", title:"Crimson Barat Glam", img:"images/barat.jpeg", products:"Kashees, Matte Emilie, MAC, Glamourous Face, Sweet Touch, Miss Rose, Huda Beauty lashes", reel:true }, // REPLACE WITH YOUR OWN IMAGE
     { id:2, cat:"Bridal", title:"Walima Soft Rose", img:"images/walima.jpeg", products:"Kashees, Matte Emilie, MAC, Glamourous Face, Sweet Touch, Miss Rose, Huda Beauty lashes" }, // REPLACE WITH YOUR OWN IMAGE
     { id:3, cat:"Bridal", title:"Golden Hour Nikkah", img:"images/nikkah.jpeg", products:"Kashees, Matte Emilie, MAC, Glamourous Face, Sweet Touch, Miss Rose, Huda Beauty lashes" }, // REPLACE WITH YOUR OWN IMAGE
-    { id:4, cat:"Bridal", title:"Classic Heirloom Bride", img:"images/mehndi4.jpeg", products:"Kashees, Matte Emilie, MAC, Glamourous Face, Sweet Touch, Miss Rose, Huda Beauty lashes" }, // REPLACE WITH YOUR OWN IMAGE
+    { id:4, cat:"Bridal", title:"Classic Heirloom Bride", img:"images/heirloom.jpeg", products:"Kashees, Matte Emilie, MAC, Glamourous Face, Sweet Touch, Miss Rose, Huda Beauty lashes" }, // REPLACE WITH YOUR OWN IMAGE
     { id:5, cat:"Party", title:"Satin Evening Glam", img:"images/glam.jpeg", products:"Kashees, Matte Emilie, MAC, Glamourous Face, Sweet Touch, Miss Rose, Huda Beauty lashes", reel:true }, // REPLACE WITH YOUR OWN IMAGE
     { id:6, cat:"Party", title:"Mehndi Night", img:"images/mehndibride.jpeg", products:"Kashees, Matte Emilie, MAC, Glamourous Face, Sweet Touch, Miss Rose, Huda Beauty lashes" }, // REPLACE WITH YOUR OWN IMAGE
     { id:7, cat:"Henna", title:"Full-Arm Bridal Mehndi", img:"images/full_arm.jpeg", products:"Organic henna paste, essential-oil sealant" }, // REPLACE WITH YOUR OWN IMAGE
     { id:8, cat:"Henna", title:"Contemporary Minimal Henna", img:"images/mehndi1.jpeg", products:"Organic henna paste, lemon-sugar sealant" }, // REPLACE WITH YOUR OWN IMAGE
-    { id:9, cat:"SFX", title:"Cinematic Battle Wound", img:"/images/sfx2.jpeg", products:"Kryolan Derma Wax, Ben Nye Fake Blood" }, // REPLACE WITH YOUR OWN IMAGE
-    { id:10, cat:"SFX", title:"Aged Character Transformation", img:"images/sfx1.jpeg", products:"Kryolan Latex, Ben Nye Creme Colors" }, // REPLACE WITH YOUR OWN IMAGE
+    { id:9, cat:"SFX", title:"Custom Makeup Arts", img:"/images/sfx2.jpeg", products:"Kryolan Derma Wax, Ben Nye Fake Blood" }, // REPLACE WITH YOUR OWN IMAGE
+    { id:10, cat:"SFX", title:"Cracked Doll Face", img:"images/sfx1.jpeg", products:"Kryolan Latex, Ben Nye Creme Colors" }, // REPLACE WITH YOUR OWN IMAGE
   ],
   
   beforeAfter: {
-    before: U("photo-1494790108377-be9c29b29330"), // REPLACE WITH YOUR OWN IMAGE: e.g., "/images/before.jpg"
-    after: U("photo-1487412947147-5cebf100ffc2"), // REPLACE WITH YOUR OWN IMAGE: e.g., "/images/after.jpg"
+    before: img:"images/before.jpeg", // REPLACE WITH YOUR OWN IMAGE: e.g., "/images/before.jpg"
+    after: img:"images/after.jpeg", // REPLACE WITH YOUR OWN IMAGE: e.g., "/images/after.jpg"
   },
   academy: [
     { id:1, type:"Free Tip", title:"Flawless Base in 12 Minutes", dur:"12 min", price:0, img:U("photo-1596462502278-27bfdc403348"), syllabus:["Skin prep essentials","Foundation matching","Setting without cakiness"] }, // REPLACE WITH YOUR OWN IMAGE
