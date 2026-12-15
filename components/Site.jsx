@@ -135,7 +135,6 @@ export default function Site() {
           <div className="relative mx-auto h-[520px] w-full max-w-lg lg:h-[600px]">
             <Img src={C.hero.a} alt="Bridal glam" className="absolute right-0 top-0 h-[460px] w-[78%] rounded-t-[200px] rounded-b-3xl shadow-xl lg:h-[540px]" />
             <Img src={C.hero.b} alt="Henna art" i={1} className="absolute bottom-0 left-0 h-56 w-48 rounded-3xl border-4 border-ivory shadow-xl" />
-            <div className="absolute right-2 top-[60%] rounded-2xl border border-white/60 bg-white/60 px-5 py-3 text-sm font-semibold shadow-lg backdrop-blur-md"><Sparkles size={14} className="mr-2 inline text-rose" />Now Booking 2026–2027 Events</div>
           </div>
         </div>
       </section>
@@ -334,7 +333,16 @@ export default function Site() {
         <div className="border-t border-line py-6 text-center text-xs text-taupe">© 2026 Artistic Aesthetics. All rights reserved.</div>
       </footer>
 
-      <a href={`https://wa.me/${C.brand.whatsapp}`} target="_blank" rel="noreferrer" className="fixed bottom-5 right-5 z-40 flex items-center gap-2 rounded-full bg-rose px-5 py-3 text-sm font-semibold text-white shadow-xl transition hover:bg-roseD"><MessageCircle size={18} />Chat on WhatsApp</a>
+<a
+  href={`https://wa.me/${C.brand.whatsapp}`}
+  target="_blank"
+  rel="noreferrer"
+  aria-label="Chat on WhatsApp"
+  className="fixed bottom-5 right-5 z-40 flex h-12 w-12 items-center justify-center gap-0 rounded-full bg-rose p-0 text-sm font-semibold text-white shadow-xl transition hover:bg-roseD sm:h-auto sm:w-auto sm:gap-2 sm:px-5 sm:py-3"
+>
+  <MessageCircle size={20} />
+  <span className="hidden sm:inline">Chat on WhatsApp</span>
+</a>
       {toast && <div className="pop fixed bottom-24 left-1/2 z-[80] -translate-x-1/2 rounded-full bg-ink px-6 py-3 text-sm text-white shadow-xl">{toast}</div>}
 
       <Chatbot />
