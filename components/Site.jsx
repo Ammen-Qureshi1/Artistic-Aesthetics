@@ -159,10 +159,10 @@ export default function Site() {
         </div>
       </section>
 
-      {/* PORTFOLIO */}
+      {/* INSPIRATION */}
       <section id="portfolio" className="bg-pearl px-5 py-24">
         <div className="mx-auto max-w-7xl">
-          <Head eyebrow="Portfolio" title="Looks we've loved creating" />
+          <Head eyebrow="Inspiration" title="Looks we've loved creating" />
           <div className="mb-6 flex flex-wrap justify-center gap-2">{cats.map((c) => <button key={c} onClick={() => setFilter(c)} className={`tab ${filter === c ? "tab-on" : ""}`}>{c} ({count(c)})</button>)}</div>
           {filter === "SFX" && <div className="pop mx-auto mb-6 max-w-2xl rounded-2xl bg-lav px-6 py-4 text-center text-sm"><b className="font-semibold">Cinematic & Prosthetic Artistry</b> — Designed for film, theatre, and creative shoots.</div>}
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
