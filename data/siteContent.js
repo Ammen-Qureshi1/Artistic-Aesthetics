@@ -41,9 +41,9 @@ const C = {
     after: "images/after.jpeg", // REPLACE WITH YOUR OWN IMAGE: e.g., "/images/after.jpg"
   },
   academy: [
-    { id:1, type:"Free Tip", title:"Flawless Base in 12 Minutes", dur:"12 min", price:0, img:U("photo-1596462502278-27bfdc403348"), syllabus:["Skin prep essentials","Foundation matching","Setting without cakiness"] }, // REPLACE WITH YOUR OWN IMAGE
-    { id:2, type:"Free Tip", title:"Henna Aftercare for Deep Stains", dur:"8 min", price:0, img:U("photo-1583001931096-959e9a1a6223"), syllabus:["Lemon-sugar sealing","What to avoid for 24h","Removing paste cleanly"] }, // REPLACE WITH YOUR OWN IMAGE
-    { id:3, type:"Masterclass", title:"Bridal Makeup Masterclass", dur:"4-Week Course", price:25000, img:U("photo-1522337360788-8b13dee7a37e"), syllabus:["Face mapping & skin types","Barat, Walima & Nikkah looks","Lash application & jewelry setting","Building your bridal kit"] }, // REPLACE WITH YOUR OWN IMAGE
+    { id:1, type:"Free Tip", title:"Flawless Base in 12 Minutes", dur:"12 min", price:0, img: "/images/base.jpg", syllabus:["Skin prep essentials","Foundation matching","Setting without cakiness"] }, // REPLACE WITH YOUR OWN IMAGE
+    { id:2, type:"Free Tip", title:"Henna Aftercare for Deep Stains", dur:"8 min", price:0, img:"/images/henna.jpg", syllabus:["Lemon-sugar sealing","What to avoid for 24h","Removing paste cleanly"] }, // REPLACE WITH YOUR OWN IMAGE
+    { id:3, type:"Masterclass", title:"Bridal Makeup Masterclass", dur:"4-Week Course", price:25000, img: "/images/masterclass.jpg", syllabus:["Face mapping & skin types","Barat, Walima & Nikkah looks","Lash application & jewelry setting","Building your bridal kit"] }, // REPLACE WITH YOUR OWN IMAGE
     { id:4, type:"Masterclass", title:"Intro to SFX & Prosthetics", dur:"3-Week Course", price:30000, img:U("photo-1509248961158-e54f6934749c"), syllabus:["Wounds & bruising","Latex & silicone basics","Aging techniques","On-set workflow"] }, // REPLACE WITH YOUR OWN IMAGE
   ],
   kitBrands:["Kashees", "Matte Emilie", "MAC", "Glamourous Face", "Sweet Touch", "Miss Rose", "Huda Beauty" ,"NARS","Kryolan (SFX)","Ben Nye"],
