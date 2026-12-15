@@ -56,8 +56,8 @@ export default function Site() {
   useEffect(() => { if (toast) { const t = setTimeout(() => setToast(""), 3500); return () => clearTimeout(t); } }, [toast]);
 
   const cats = ["All", "Bridal", "Party", "Henna", "SFX"];
-  const count = (c) => (c === "All" ? C.portfolio.length : C.portfolio.filter((p) => p.cat === c).length);
-  const items = filter === "All" ? C.portfolio : C.portfolio.filter((p) => p.cat === filter);
+  const count = (c) => (c === "All" ? C.inspiration.length : C.inspiration.filter((p) => p.cat === c).length);
+  const items = filter === "All" ? C.inspiration : C.inspiration.filter((p) => p.cat === filter);
 
   // Quote math
   const svc = C.services.find((x) => x.id === q.service);
@@ -129,7 +129,7 @@ export default function Site() {
             <span className="eyebrow inline-block rounded-full bg-blush px-4 py-2">Bridal • Party • Henna • SFX Artistry</span>
             <h1 className="mt-6 font-serif text-5xl font-medium leading-[1.05] md:text-7xl">Where Timeless Elegance Meets <em className="text-rose">Creative Artistry.</em></h1>
             <p className="mt-6 max-w-lg text-lg text-taupe">Luxury bridal makeup and intricate henna for your most important days, cinematic SFX for the screen — and online makeup education to learn the craft yourself.</p>
-            <div className="mt-8 flex flex-wrap gap-3"><button className="btn" onClick={() => go("booking")}>Book Your Date</button><button className="btn-o" onClick={() => go("portfolio")}>Explore Portfolio</button></div>
+            <div className="mt-8 flex flex-wrap gap-3"><button className="btn" onClick={() => go("booking")}>Book Your Date</button><button className="btn-o" onClick={() => go("inspiration")}>Explore inspiration</button></div>
             <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-taupe">{["100% Authentic Luxury Kit", "Home Service Available", "Online & Local"].map((t) => <span key={t} className="flex items-center gap-2"><Check size={14} className="text-rose" />{t}</span>)}</div>
           </div>
           <div className="relative mx-auto h-[520px] w-full max-w-lg lg:h-[600px]">
@@ -160,7 +160,7 @@ export default function Site() {
       </section>
 
       {/* INSPIRATION */}
-      <section id="portfolio" className="bg-pearl px-5 py-24">
+      <section id="inspiration" className="bg-pearl px-5 py-24">
         <div className="mx-auto max-w-7xl">
           <Head eyebrow="Inspiration" title="Looks we've loved creating" />
           <div className="mb-6 flex flex-wrap justify-center gap-2">{cats.map((c) => <button key={c} onClick={() => setFilter(c)} className={`tab ${filter === c ? "tab-on" : ""}`}>{c} ({count(c)})</button>)}</div>
