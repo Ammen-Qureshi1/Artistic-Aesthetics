@@ -28,9 +28,14 @@ export default function Chatbot() {
   };
 
   if (!open) return (
-    <button onClick={() => setOpen(true)} className="fixed bottom-5 left-5 z-40 flex items-center gap-2 rounded-full border border-line bg-white px-5 py-3 text-sm font-semibold text-ink shadow-xl transition hover:border-rose">
-      <Sparkles size={16} className="text-rose" />Beauty Tips
-    </button>
+    <button
+  onClick={() => setOpen(true)}
+  aria-label="Open Beauty Tips chatbot"
+  className="fixed bottom-5 left-5 z-40 flex h-12 w-12 items-center justify-center gap-0 rounded-full border border-line bg-white p-0 text-sm font-semibold text-ink shadow-xl transition hover:border-rose sm:h-auto sm:w-auto sm:gap-2 sm:px-5 sm:py-3"
+>
+  <Sparkles size={20} className="text-rose" />
+  <span className="hidden sm:inline">Beauty Tips</span>
+</button>
   );
   return (
     <div className="pop fixed bottom-5 left-5 z-[55] flex h-[min(580px,82vh)] w-[calc(100vw-2.5rem)] max-w-sm flex-col overflow-hidden rounded-3xl border border-line bg-ivory shadow-2xl">
