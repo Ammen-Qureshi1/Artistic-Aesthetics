@@ -5,7 +5,7 @@ const U = (id) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=900&
 const C = {
   brand: { name:"Artistic Aesthetics", tagline:"Timeless Bridal Glam, Intricate Henna & Cinematic SFX Artistry.",
     whatsapp:"923305891021", email:"artistic.aesthetics01@gmail.com", city:"Islamabad - Bannu, Pakistan", hours:"Mon–Sat, 10:00 am – 8:00 pm" }, // EDIT contact details
-  nav: [["Services","services"],["Inspiration","portfolio"],["Quote Builder","quote"],["Academy","academy"],["About & Kit","kit"],["FAQ","faq"]],
+  nav: [["Services","services"],["Inspiration","inspiration"],["Quote Builder","quote"],["Academy","academy"],["About & Kit","kit"],["FAQ","faq"]],
   hero: {
     a: U("photo-1487412947147-5cebf100ffc2"), // REPLACE WITH YOUR OWN IMAGE: e.g., "/images/hero-bridal.jpg"
     b: "images/eye.jpg", // REPLACE WITH YOUR OWN IMAGE: e.g., "/images/hero-henna.jpg"
@@ -23,7 +23,7 @@ const C = {
     { id:"lashes", name:"Luxury Mink Lashes & Extensions", price:2000 },
     { id:"henna", name:"Bridal Henna Add-on", price:3000 },
   ],
-  portfolio: [
+  inspiration: [
     { id:1, cat:"Bridal", title:"Crimson Barat Glam", img:"images/barat.jpeg", products:"Kashees, Matte Emilie, MAC, Glamourous Face, Sweet Touch, Miss Rose, Huda Beauty lashes", reel:true }, // REPLACE WITH YOUR OWN IMAGE
     { id:2, cat:"Bridal", title:"Walima Soft Rose", img:"images/walima.jpeg", products:"Kashees, Matte Emilie, MAC, Glamourous Face, Sweet Touch, Miss Rose, Huda Beauty lashes" }, // REPLACE WITH YOUR OWN IMAGE
     { id:3, cat:"Bridal", title:"Golden Hour Nikkah", img:"images/nikkah.jpeg", products:"Kashees, Matte Emilie, MAC, Glamourous Face, Sweet Touch, Miss Rose, Huda Beauty lashes" }, // REPLACE WITH YOUR OWN IMAGE
