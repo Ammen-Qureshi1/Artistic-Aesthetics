@@ -7,8 +7,8 @@ const C = {
     whatsapp:"923305891021", email:"artistic.aesthetics01@gmail.com", city:"Islamabad - Bannu, Pakistan", hours:"Mon–Sat, 10:00 am – 8:00 pm" }, // EDIT contact details
   nav: [["Services","services"],["Inspiration","inspiration"],["Quote Builder","quote"],["Academy","academy"],["About & Kit","kit"],["FAQ","faq"]],
   hero: {
-    a: U("photo-1487412947147-5cebf100ffc2"), // REPLACE WITH YOUR OWN IMAGE: e.g., "/images/hero-bridal.jpg"
-    b: "images/eye.jpg", // REPLACE WITH YOUR OWN IMAGE: e.g., "/images/hero-henna.jpg"
+    a: "images/top.jpeg", // REPLACE WITH YOUR OWN IMAGE: e.g., "/images/hero-bridal.jpg"
+    b: "images/logo.jpeg", // REPLACE WITH YOUR OWN IMAGE: e.g., "/images/hero-henna.jpg"
   },
   guestPrice: 8000, // PKR per extra party guest
   services: [
@@ -37,8 +37,8 @@ const C = {
   ],
   
   beforeAfter: {
-    before: img:"images/before.jpeg", // REPLACE WITH YOUR OWN IMAGE: e.g., "/images/before.jpg"
-    after: img:"images/after.jpeg", // REPLACE WITH YOUR OWN IMAGE: e.g., "/images/after.jpg"
+    before: "images/before.jpeg", // REPLACE WITH YOUR OWN IMAGE: e.g., "/images/before.jpg"
+    after: "images/after.jpeg", // REPLACE WITH YOUR OWN IMAGE: e.g., "/images/after.jpg"
   },
   academy: [
     { id:1, type:"Free Tip", title:"Flawless Base in 12 Minutes", dur:"12 min", price:0, img:U("photo-1596462502278-27bfdc403348"), syllabus:["Skin prep essentials","Foundation matching","Setting without cakiness"] }, // REPLACE WITH YOUR OWN IMAGE
