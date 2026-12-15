@@ -5,7 +5,7 @@ const U = (id) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=900&
 const C = {
   brand: { name:"Artistic Aesthetics", tagline:"Timeless Bridal Glam, Intricate Henna & Cinematic SFX Artistry.",
     whatsapp:"923305891021", email:"artistic.aesthetics01@gmail.com", city:"Islamabad - Bannu, Pakistan", hours:"Mon–Sat, 10:00 am – 8:00 pm" }, // EDIT contact details
-  nav: [["Services","services"],["Portfolio","portfolio"],["Quote Builder","quote"],["Academy","academy"],["About & Kit","kit"],["FAQ","faq"]],
+  nav: [["Services","services"],["Inspiration","portfolio"],["Quote Builder","quote"],["Academy","academy"],["About & Kit","kit"],["FAQ","faq"]],
   hero: {
     a: U("photo-1487412947147-5cebf100ffc2"), // REPLACE WITH YOUR OWN IMAGE: e.g., "/images/hero-bridal.jpg"
     b: "images/eye.jpg", // REPLACE WITH YOUR OWN IMAGE: e.g., "/images/hero-henna.jpg"
